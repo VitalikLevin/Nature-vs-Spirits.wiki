@@ -1,7 +1,5 @@
 Welcome to the Official "Nature-vs.-Evil-Sprits" wiki!
 
-"Nature vs. Evil Spirits" is a tower defense for Windows.
-
 # F.A.Q.
 
 **-Why your game looks so bad?**
