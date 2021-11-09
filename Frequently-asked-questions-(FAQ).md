@@ -1,6 +1,5 @@
-Welcome to the Official "Nature-vs.-Evil-Sprits" wiki!
+_If you can't understand English language, you can go to 
 
-# F.A.Q.
 
 **-Why your game looks so bad?**
 
