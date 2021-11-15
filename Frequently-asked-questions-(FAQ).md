@@ -7,3 +7,9 @@ Because it is in Alpha Test.
 **-How to spawn a tower?**
 
 The _Left Mouse Button_ can spawn it.
+
+**-How are the versions of this game numbered?**
+
+They are numbered in this way:
+`version_name-day-month-year`
+For example: 0.0.01-03-11-2021
