@@ -32,4 +32,10 @@ Name of a branch
 
 - [x] Sleep 6 hours
 
+Note:
+
 >Nice bike.
+
+Keycode:
+
+<kbd>Alt+F4</kbd>
