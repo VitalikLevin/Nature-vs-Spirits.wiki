@@ -18,7 +18,9 @@ Name of a branch
 
 `Test value`
 
-![Nice bike](https://static.wixstatic.com/media/710857_1d9ea026e40d45d79e71905bcb46f5f2~mv2.jpg/v1/fill/w_640,h_480,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01/710857_1d9ea026e40d45d79e71905bcb46f5f2~mv2.webp)
+Image:
+
+![Nice bike](https://static.wixstatic.com/media/710857_1d9ea026e40d45d79e71905bcb46f5f2~mv2.jpg/v1/fill/w_400,h_300,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01/710857_1d9ea026e40d45d79e71905bcb46f5f2~mv2.webp)
 
 ## Secret things
 
