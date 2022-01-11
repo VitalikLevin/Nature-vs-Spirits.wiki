@@ -38,10 +38,10 @@ Image:
 | Smile         | Description      |
 | ------------- | ---------------- |
 | 🍔            | Hamburger        |
-| 🙄            | MyEyes - 1       |
+| 🙄            | Sadness          |
 | 🎁            | present          |
 | ℹ️            | Information icon |
-| :octocat:     | Octocat          |
+| :shipit:      | Shipit           |
 
 Note:
 
