@@ -37,6 +37,7 @@ Image:
 | 🙄            | MyEyes - 1       |
 | 🎁            | present          |
 | ℹ️            | Information icon |
+| :octocat:     | Octocat          |
 
 Note:
 
@@ -64,3 +65,7 @@ Code:
 Link:
 
 <a href="ffffff">http://clck.ru/9TFat</a>
+
+Footnote:
+
+"Oh no, my brains are broken[^1]" - Random programmer, 2022
