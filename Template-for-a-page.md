@@ -68,4 +68,10 @@ Link:
 
 Footnote:
 
-"Oh no, my brains are broken[^1]" - Random programmer, 2022
+Here is a simple footnote[^1].
+
+A footnote can also have multiple lines[^2].  
+
+You can also use words, to fit your writing style more closely[^note].
+
+Press Right Mouse Button to die[^cleverman].
