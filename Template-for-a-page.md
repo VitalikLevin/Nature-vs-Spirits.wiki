@@ -1,30 +1,46 @@
 # H1
 
+    # Large
+
 ## H2
+
+    ## Very big
 
 ### H3
 
+    ### Big
+
 #### H4
+
+    #### Medium size
 
 ##### H5
 
+    ##### Small
+
 ###### H6
 
-Bold
+    ###### Very small
 
-**Test value**
+**Bold**
 
-Cursive
+    **Test value**
 
-_Test value_
+_Italic_
 
-Name of a branch
+    _Test value_
 
-`Test value`
+`Name of a branch`
+
+    `Test value`
 
 Image:
 
-![Nice bike](https://static.wixstatic.com/media/710857_1d9ea026e40d45d79e71905bcb46f5f2~mv2.jpg/v1/fill/w_400,h_300,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01/710857_1d9ea026e40d45d79e71905bcb46f5f2~mv2.webp)
+![😴](https://www.webfx.com/wp-content/themes/fx/assets/img/tools/emoji-cheat-sheet/graphics/emojis/sleeping.png)
+
+```
+![👾](https://www.webfx.com/wp-content/themes/fx/assets/img/tools/emoji-cheat-sheet/graphics/emojis/space_invader.png)
+```
 
 ## Secret things
 
