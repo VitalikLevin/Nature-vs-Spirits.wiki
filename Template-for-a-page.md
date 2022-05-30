@@ -34,7 +34,7 @@ _Italic_
 
     `Test value`
 
-## Image:
+## Image
 
 ![😴](https://www.webfx.com/wp-content/themes/fx/assets/img/tools/emoji-cheat-sheet/graphics/emojis/sleeping.png)
 
@@ -45,11 +45,18 @@ _Italic_
 ## An array
 
 <details>
-<summary>What I must do today</summary>
+  <summary>What I must do today</summary>
 
-- [ ] Break a table
-- [x] Shutdown the laptop
+  I must write some code today.
 </details>
+
+````plain
+<details>
+  <summary>Test array</summary>
+
+  Who turned off the Internet?
+</details>
+````
 
 ## A table
 
@@ -59,13 +66,20 @@ _Italic_
 | 🎁            | A present        |
 | ℹ️            | Information icon |
 
-## Note:
+````plain
+| A header | It is also a header        |
+| -------- | -------------------------- |
+| Foo      | Programmers like this word |
+| Bug      | They hate this word        |
+````
+
+## Note
 
 >Nice bike
 
     > Test value
 
-## Keycode:
+## Keycode
 
 <kbd>Alt+F4</kbd>
 
