@@ -22,13 +22,18 @@
 
     ###### Very small
 
+## Something bold
 **Bold**
 
     **Test value**
 
+## Something italic
+
 _Italic_
 
     _Test value_
+
+## Text with a rect
 
 `Name of a branch`
 
@@ -36,10 +41,10 @@ _Italic_
 
 ## Image
 
-![😴](https://www.webfx.com/wp-content/themes/fx/assets/img/tools/emoji-cheat-sheet/graphics/emojis/sleeping.png)
+![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png)
 
 ````plain
-![👾](https://www.webfx.com/wp-content/themes/fx/assets/img/tools/emoji-cheat-sheet/graphics/emojis/space_invader.png)
+![Test value](https://vitaliklevin.github.io/files/svg/1f973.svg)
 ````
 
 ## An array
@@ -85,15 +90,15 @@ _Italic_
 
     <kbd>Test value</kbd>
 
-## A code block:
+## A code block
 
 ````csharp   
-using System.Collections;
+using System;
 using UnityEngine;
 public class Example: MonoBehaviour
 {
-    //It's a comment in a C Sharp script or JSON file.
-    private GameObject myBrains;
+    //It is a comment in a C Sharp script or JSON file.
+    private int myBrains;
     void Start ()
     {
         myBrains = null;
