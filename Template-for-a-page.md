@@ -1,28 +1,67 @@
+## Headings
+
 # H1
 
-    # Large
+```
+# Large
+```
+
+````html
+<h1>Large</h1>
+````
 
 ## H2
 
-    ## Very big
+```
+## Very big
+```
+
+````html
+<h2>Very big</h2>
+````
 
 ### H3
 
-    ### Big
+```
+### Big
+```
+
+````html
+<h3>Big</h3>
+````
 
 #### H4
 
-    #### Medium size
+```
+#### Medium size
+```
+
+````html
+<h4>Medium size</h4>
+````
 
 ##### H5
 
-    ##### Small
+```
+##### Small
+```
+
+````html
+<h5>Small</h5>
+````
 
 ###### H6
 
-    ###### Very small
+```
+###### Very small
+```
+
+````html
+<h6>Very small</h6>
+````
 
 ## Something bold
+
 **Bold**
 
     **Test value**
@@ -43,8 +82,15 @@ _Italic_
 
 ![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png)
 
-````plain
-![Test value](https://vitaliklevin.github.io/files/svg/1f973.svg)
+```
+![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/1f973.svg)
+```
+
+````html
+<img width="128px" height="128px"
+  alt="Face with Party Horn and Party Hat"
+  title="Face with Party Horn and Party Hat"
+  src="https://vitaliklevin.github.io/files/svg/1f973.svg">
 ````
 
 ## An array
@@ -80,9 +126,15 @@ _Italic_
 
 ## Note
 
->Nice bike
+> Nice bike
 
-    > Test value
+```
+> Test value
+```
+
+````html
+<blockquote>Test value</blockquote>
+````
 
 ## Keycode
 
@@ -97,7 +149,7 @@ using System;
 using UnityEngine;
 public class Example: MonoBehaviour
 {
-    //It is a comment in a C Sharp script or JSON file.
+    // It is a comment in a C Sharp script or JSON file.
     private int myBrains;
     void Start ()
     {
@@ -118,3 +170,9 @@ public class Example: MonoBehaviour
         }
     }
     ````
+
+## A comment
+
+````html
+<!-- What did I write here? -->
+````
