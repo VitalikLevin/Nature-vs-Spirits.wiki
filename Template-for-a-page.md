@@ -93,6 +93,21 @@ _Italic_
   src="https://vitaliklevin.github.io/files/svg/1f973.svg">
 ````
 
+### Image with link
+
+[![Return to top](https://vitaliklevin.github.io/files/svg/top.svg)](#top)
+
+```
+[![Test Value](https://vitaliklevin.github.io/files/svg/1f4e1.svg)](#a-code-block)
+```
+
+````html
+<a href="#headings" title="Test Value">
+  <img src="https://vitaliklevin.github.io/files/images/nves-box.png"
+    alt="Test Value"/>
+</a>
+````
+
 ## An array
 
 <details>
