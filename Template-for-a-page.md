@@ -90,7 +90,7 @@ _Italic_
 <img width="128px" height="128px"
   alt="Face with Party Horn and Party Hat"
   title="Face with Party Horn and Party Hat"
-  src="https://vitaliklevin.github.io/files/svg/1f973.svg">
+  src="https://vitaliklevin.github.io/files/svg/1f973.svg"/>
 ````
 
 ### Image with link
@@ -116,7 +116,7 @@ _Italic_
   I must write some code today.
 </details>
 
-````plain
+````html
 <details>
   <summary>Test array</summary>
 
@@ -155,7 +155,9 @@ _Italic_
 
 <kbd>Alt+F4</kbd>
 
-    <kbd>Test value</kbd>
+````html
+<kbd>Test value</kbd>
+````
 
 ## A code block
 
@@ -176,7 +178,7 @@ public class Example: MonoBehaviour
     ````csharp
     using UnityEngine;
     /// <summary>
-    /// It is a XML comment in a C Sharp script
+    /// One of the worst scripts ever
     /// </summary>
     class Foo {
         void Start ()
