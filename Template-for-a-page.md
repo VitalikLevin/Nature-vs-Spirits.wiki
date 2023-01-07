@@ -66,6 +66,10 @@
 
     **Test value**
 
+````html
+<strong>It is not a test value</strong>
+````
+
 ## Something italic
 
 _Italic_
@@ -77,6 +81,10 @@ _Italic_
 `Name of a branch`
 
     `Test value`
+
+````html
+<code>Hello from 2023!</code>
+````
 
 ## Image
 
@@ -90,7 +98,7 @@ _Italic_
 <img width="128px" height="128px"
   alt="Face with Party Horn and Party Hat"
   title="Face with Party Horn and Party Hat"
-  src="https://vitaliklevin.github.io/files/svg/1f973.svg"/>
+  src="https://vitaliklevin.github.io/files/svg/1f973.svg">
 ````
 
 ### Image with link
@@ -104,7 +112,7 @@ _Italic_
 ````html
 <a href="#headings" title="Test Value">
   <img src="https://vitaliklevin.github.io/files/images/nves-box.png"
-    alt="Test Value"/>
+    alt="Test Value">
 </a>
 ````
 
