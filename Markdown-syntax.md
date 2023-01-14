@@ -2,9 +2,9 @@
 
 # H1
 
-```
+````markdown
 # Large
-```
+````
 
 ````html
 <h1>Large</h1>
@@ -12,9 +12,9 @@
 
 ## H2
 
-```
+````markdown
 ## Very big
-```
+````
 
 ````html
 <h2>Very big</h2>
@@ -22,9 +22,9 @@
 
 ### H3
 
-```
+````markdown
 ### Big
-```
+````
 
 ````html
 <h3>Big</h3>
@@ -32,9 +32,9 @@
 
 #### H4
 
-```
+````markdown
 #### Medium size
-```
+````
 
 ````html
 <h4>Medium size</h4>
@@ -42,9 +42,9 @@
 
 ##### H5
 
-```
+````markdown
 ##### Small
-```
+````
 
 ````html
 <h5>Small</h5>
@@ -52,9 +52,9 @@
 
 ###### H6
 
-```
+````markdown
 ###### Very small
-```
+````
 
 ````html
 <h6>Very small</h6>
@@ -64,7 +64,9 @@
 
 **Bold**
 
-    **Test value**
+````markdown
+**Test value**
+````
 
 ````html
 <strong>It is not a test value</strong>
@@ -74,13 +76,21 @@
 
 _Italic_
 
-    _Test value_
+````markdown
+_Test value_
+````
+
+````markdown
+*The second way*
+````
 
 ## Text with a rect
 
 `Name of a branch`
 
-    `Test value`
+````markdown
+`Test value`
+````
 
 ````html
 <code>Hello from 2023!</code>
@@ -169,9 +179,9 @@ Visit [README file][readmefile], please.
 
 > Nice bike
 
-```
+````markdown
 > Test value
-```
+````
 
 ````html
 <blockquote>Test value</blockquote>
