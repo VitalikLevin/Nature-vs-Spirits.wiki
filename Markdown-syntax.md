@@ -86,13 +86,31 @@ _Italic_
 <code>Hello from 2023!</code>
 ````
 
+## Link
+
+[Wiki Homepage](https://github.com/vitaliklevin/nature-vs-spirits/wiki)
+
+````markdown
+[Best pictures from Vitaliy Levin's website](https://vitaliklevin.github.io/picofmonth/)
+````
+
+````markdown
+Visit [README file][readmefile], please.
+
+[readmefile]: https://github.com/vitaliklevin/nature-vs-spirits#readme
+````
+
+````html
+<a href="https://vitaliklevin.github.io/" title="My website">My website</a>
+````
+
 ## Image
 
 ![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png)
 
-```
+````markdown
 ![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/1f973.svg)
-```
+````
 
 ````html
 <img width="128px" height="128px"
@@ -105,9 +123,9 @@ _Italic_
 
 [![Return to top](https://vitaliklevin.github.io/files/svg/top.svg)](#top)
 
-```
+````markdown
 [![Test Value](https://vitaliklevin.github.io/files/svg/1f4e1.svg)](#a-code-block)
-```
+````
 
 ````html
 <a href="#headings" title="Test Value">
@@ -178,7 +196,7 @@ public class Example: MonoBehaviour
     private int myBrains;
     void Start ()
     {
-        myBrains = null;
+        myBrains = 0;
     }
 }
 ````
