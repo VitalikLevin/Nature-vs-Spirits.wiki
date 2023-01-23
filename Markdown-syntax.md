@@ -65,6 +65,10 @@
 **Bold**
 
 ````markdown
+__One of the ways__
+````
+
+````markdown
 **Test value**
 ````
 
@@ -82,6 +86,18 @@ _Test value_
 
 ````markdown
 *The second way*
+````
+
+## Very Important Text
+
+***Bold'n'Italic***
+
+````markdown
+***Who likes lots of password stars?***
+````
+
+````markdown
+___Space = %20___
 ````
 
 ## Text with a rect
