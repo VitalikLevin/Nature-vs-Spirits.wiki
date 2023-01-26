@@ -1,0 +1,31 @@
+== Headings
+= H1
+[source,asciidoc]
+----
+= Large
+----
+== H2
+[source,asciidoc]
+----
+== Heading 2
+----
+=== H3
+[source,asciidoc]
+----
+=== Heading 3
+----
+==== H4
+[source,asciidoc]
+----
+==== Heading 4
+----
+===== H5
+[source,asciidoc]
+----
+===== Heading 5
+----
+====== H6
+[source,asciidoc]
+----
+====== Heading 6
+----
