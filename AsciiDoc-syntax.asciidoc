@@ -29,3 +29,15 @@
 ----
 ====== Very small
 ----
+== Something bold
+*Bold*
+[source,asciidoc]
+----
+*Test Value*
+----
+== Something italic
+_Italic_
+[source,asciidoc]
+----
+_Test Value_
+----
