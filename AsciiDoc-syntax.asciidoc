@@ -47,7 +47,7 @@ https://vitaliklevin.github.io/[My website]
 ----
 https://vitaliklevin.github.io/teapot/[HTTP 418 page] 
 ----
-link:../../wiki[The second way to back Home]
+link:../wiki[The second way to back Home]
 [source,asciidoc]
 ----
 link:#headings[Back to headings]
