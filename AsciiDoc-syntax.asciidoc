@@ -41,6 +41,12 @@ _Italic_
 ----
 _Test Value_
 ----
+== Monospace block
+`+localhost:1337+`
+[source,asciidoc]
+----
+`+bundle exec jekyll serve+`
+----
 == Links
 https://vitaliklevin.github.io/[My website]
 [source,asciidoc]
@@ -64,6 +70,21 @@ Markdown *0* - AsciiDoc *1*.footnote:[GitHub wiki doesn't support Markdown footn
 ----
 Test phrase.footnote:[In Github footnotes are rendered in the end of a document.]
 ----
+== A code block
+[source,csharp]
+----
+using System;
+using UnityEngine;
+----
+
+[source,asciidoc]
+  [source,csharp]
+  ----
+  /// <summary>
+  /// XML Section in C Sharp example
+  /// </summary>
+  ----
+
 == Comment
 [source,asciidoc]
 ----
