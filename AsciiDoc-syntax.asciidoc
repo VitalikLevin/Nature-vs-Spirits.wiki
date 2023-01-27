@@ -41,3 +41,38 @@ _Italic_
 ----
 _Test Value_
 ----
+== Links
+https://vitaliklevin.github.io/[My website]
+[source,asciidoc]
+----
+https://vitaliklevin.github.io/teapot/[HTTP 418 page] 
+----
+link:../../wiki[The second way to back Home]
+[source,asciidoc]
+----
+link:#headings[Back to headings]
+----
+== Image
+image::https://vitaliklevin.github.io/files/images/spaceworm.png[Worm in Space]
+[source,asciidoc]
+----
+image::https://vitaliklevin.github.io/files/svg/1f4be.svg[Floppy Disk]
+----
+== A footnote
+Markdown *0* - AsciiDoc *1*.footnote:[GitHub wiki doesn't support Markdown footnotes]
+[source,asciidoc]
+----
+Test phrase.footnote:[In Github footnotes are rendered in the end of a document.]
+----
+== Comment
+[source,asciidoc]
+----
+// JavaScript moment
+----
+[source,asciidoc]
+----
+////
+Mission Passed
+Respect+
+////
+----
