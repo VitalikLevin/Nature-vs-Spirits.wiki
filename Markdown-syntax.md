@@ -2,163 +2,163 @@
 
 # H1
 
-````markdown
+```markdown
 # Large
-````
+```
 
-````html
+```html
 <h1>Large</h1>
-````
+```
 
 ## H2
 
-````markdown
+```markdown
 ## Very big
-````
+```
 
-````html
+```html
 <h2>Very big</h2>
-````
+```
 
 ### H3
 
-````markdown
+```markdown
 ### Big
-````
+```
 
-````html
+```html
 <h3>Big</h3>
-````
+```
 
 #### H4
 
-````markdown
+```markdown
 #### Medium size
-````
+```
 
-````html
+```html
 <h4>Medium size</h4>
-````
+```
 
 ##### H5
 
-````markdown
+```markdown
 ##### Small
-````
+```
 
-````html
+```html
 <h5>Small</h5>
-````
+```
 
 ###### H6
 
-````markdown
+```markdown
 ###### Very small
-````
+```
 
-````html
+```html
 <h6>Very small</h6>
-````
+```
 
 ## Something bold
 
 **Bold**
 
-````markdown
+```markdown
 __One of the ways__
-````
+```
 
-````markdown
+```markdown
 **Test value**
-````
+```
 
-````html
+```html
 <strong>It is not a test value</strong>
-````
+```
 
 ## Something italic
 
 _Italic_
 
-````markdown
+```markdown
 _Test value_
-````
+```
 
-````markdown
+```markdown
 *The second way*
-````
+```
 
 ## Very Important Text
 
 ***Bold'n'Italic***
 
-````markdown
+```markdown
 ***Who likes lots of password stars?***
-````
+```
 
-````markdown
+```markdown
 ___Space = %20___
-````
+```
 
 ## Text with a rect
 
 `Name of a branch`
 
-````markdown
+```markdown
 `Test value`
-````
+```
 
-````html
+```html
 <code>Hello from 2023!</code>
-````
+```
 
 ## Link
 
 [Wiki Homepage](https://github.com/vitaliklevin/nature-vs-spirits/wiki)
 
-````markdown
+```markdown
 [Best pictures from Vitaliy Levin's website](https://vitaliklevin.github.io/picofmonth/)
-````
+```
 
-````markdown
+```markdown
 Visit [README file][readmefile], please.
 
 [readmefile]: https://github.com/vitaliklevin/nature-vs-spirits#readme
-````
+```
 
-````html
+```html
 <a href="https://vitaliklevin.github.io/" title="My website">My website</a>
-````
+```
 
 ## Image
 
 ![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png)
 
-````markdown
+```markdown
 ![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/1f973.svg)
-````
+```
 
-````html
+```html
 <img width="128px" height="128px"
   alt="Face with Party Horn and Party Hat"
   title="Face with Party Horn and Party Hat"
   src="https://vitaliklevin.github.io/files/svg/1f973.svg">
-````
+```
 
 ### Image with link
 
 [![Return to top](https://vitaliklevin.github.io/files/svg/top.svg)](#top)
 
-````markdown
+```markdown
 [![Test Value](https://vitaliklevin.github.io/files/svg/1f4e1.svg)](#a-code-block)
-````
+```
 
-````html
+```html
 <a href="#headings" title="Test Value">
   <img src="https://vitaliklevin.github.io/files/images/nves-box.png"
     alt="Test Value">
 </a>
-````
+```
 
 ## An array
 
@@ -168,13 +168,13 @@ Visit [README file][readmefile], please.
   I must write some code today.
 </details>
 
-````html
+```html
 <details>
   <summary>Test array</summary>
 
   Who turned off the Internet?
 </details>
-````
+```
 
 ## A table
 
@@ -184,64 +184,60 @@ Visit [README file][readmefile], please.
 | 🎁            | A present        |
 | ℹ️            | Information icon |
 
-````plain
+```plain
 | A header | It is also a header        |
 | -------- | -------------------------- |
 | Foo      | Programmers like this word |
 | Bug      | They hate this word        |
-````
+```
 
 ## Note
 
 > Nice bike
 
-````markdown
+```markdown
 > Test value
-````
+```
 
-````html
+```html
 <blockquote>Test value</blockquote>
-````
+```
 
 ## Keycode
 
 <kbd>Alt+F4</kbd>
 
-````html
+```html
 <kbd>Test value</kbd>
-````
+```
 
 ## A code block
 
-````csharp   
-using System;
+```csharp
 using UnityEngine;
-public class Example: MonoBehaviour
-{
-    // It is a comment in a C Sharp script or JSON file.
+public class Example: MonoBehaviour {
+    // It is a comment in a C Sharp script.
     private int myBrains;
-    void Start ()
-    {
+    void Start() {
         myBrains = 0;
     }
 }
-````
+```
 
-    ````csharp
+    ```csharp
     using UnityEngine;
     /// <summary>
-    /// One of the worst scripts ever
+    /// An XML comment to the one of the worst scripts ever
     /// </summary>
-    class Foo {
-        void Start ()
-        {
+    public class Foo {
+        void Start() {
             Debug.Log("I am a programmer");
         }
     }
-    ````
+    ```
 
 ## A comment
 
-````html
+```html
 <!-- What did I write here? -->
-````
+```
