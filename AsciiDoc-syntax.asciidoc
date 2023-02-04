@@ -51,9 +51,9 @@ _Test Value_
 https://vitaliklevin.github.io/[My website]
 [source,asciidoc]
 ----
-https://vitaliklevin.github.io/teapot/[HTTP 418 page] 
+https://vitaliklevin.github.io/teapot/[HTTP 418 page]
 ----
-link:../wiki[The second way to back Home]
+link:../wiki[A relative link to Home]
 [source,asciidoc]
 ----
 link:#headings[Back to headings]
@@ -81,7 +81,7 @@ using UnityEngine;
   [source,csharp]
   ----
   /// <summary>
-  /// XML Section in C Sharp example
+  /// XML Section in a C Sharp example
   /// </summary>
   ----
 
