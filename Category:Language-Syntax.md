@@ -1,4 +1,4 @@
-> ℹ️ Note: It is a list of pages.
+> ℹ️ Note: It is a page for a category.
 
 ### A
 - [Asciidoc](./asciidoc-syntax)
