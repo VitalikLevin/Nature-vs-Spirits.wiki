@@ -1,3 +1,6 @@
+# Introduction
+You can edit and create maps for Nature vs. Spirits in any text editor.
+
 ## Basic Structure
 > **lawn-1.txt** from `v0.1.0-prerelease.3`
 ```
