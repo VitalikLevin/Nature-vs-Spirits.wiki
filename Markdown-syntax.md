@@ -159,7 +159,7 @@ Visit [README file][readmefile], please.
 
 ### Image with link
 
-[![Return to top](https://vitaliklevin.github.io/files/svg/top.svg)](#top)
+[![Return to top](https://github.com/VitalikLevin/VitalikLevin.github.io/blob/0d7205870a00ea47a694a5663be4421df7eedadc/files/svg/top.svg)](#top)
 
 ```markdown
 [![Test Value](https://vitaliklevin.github.io/files/svg/1f4e1.svg)](#a-code-block)
