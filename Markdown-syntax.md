@@ -100,7 +100,7 @@ _Test value_
 ___Space = %20___
 ```
 
-## Text with a rect
+## Monospace text
 
 `Name of a branch`
 
@@ -110,6 +110,18 @@ ___Space = %20___
 
 ```html
 <code>Hello from 2023!</code>
+```
+
+## Mistaken text
+
+~~Here we go again.~~
+
+```markdown
+~~TODO: Paste text.~~
+```
+
+```html
+<del>That was a bad game.</del>
 ```
 
 ## Link
