@@ -159,7 +159,13 @@ Visit [README file][readmefile], please.
 
 ### Image with link
 
-[![Return to top](https://github.com/VitalikLevin/VitalikLevin.github.io/blob/0d7205870a00ea47a694a5663be4421df7eedadc/files/svg/top.svg)](#top)
+<a href="#top" title="Return to top">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/VitalikLevin/VitalikLevin.github.io/blob/d97ae9a1c7998f3a7267bccf19fe9e6cf33516e2/files/svg/top.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/VitalikLevin/VitalikLevin.github.io/blob/0d7205870a00ea47a694a5663be4421df7eedadc/files/svg/top.svg">
+    <img alt="Return to top" src="https://github.com/VitalikLevin/VitalikLevin.github.io/blob/0d7205870a00ea47a694a5663be4421df7eedadc/files/svg/top.svg">
+  </picture>
+<a>
 
 ```markdown
 [![Test Value](https://vitaliklevin.github.io/files/svg/1f4e1.svg)](#a-code-block)
