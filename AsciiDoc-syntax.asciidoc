@@ -4,20 +4,44 @@
 ----
 = Large
 ----
+[source,asciidoc]
+----
+Another large heading
+---------------------
+The rest of document can be found here.
+----
 == H2
 [source,asciidoc]
 ----
 == Very big
+----
+[source,asciidoc]
+----
+Also a very big heading
+~~~~~~~~~~~~~~~~~~~~~~~
+:)
 ----
 === H3
 [source,asciidoc]
 ----
 === Big
 ----
+[source,asciidoc]
+----
+It is a big heading
+^^^^^^^^^^^^^^^^^^^
+TODO: Add _Lorem ipsum_.
+----
 ==== H4
 [source,asciidoc]
 ----
 ==== Medium size
+----
+[source,asciidoc]
+----
+There is a medium size heading
+++++++++++++++++++++++++++++++
+Some text.
 ----
 ===== H5
 [source,asciidoc]
@@ -85,6 +109,20 @@ using UnityEngine;
   /// </summary>
   ----
 
+== Instead of `+<br>+`
+One day an average man walked on a street +
+...but he didn't notice a car.
+[source,asciidoc]
+----
+There is a JavaScript `+variable+` +
+...and it is `+uNDeFinED+` XD.
+----
+[source,asciidoc]
+----
+console > Error count: 0
+
+user > console.log("Error count: 1337");
+----
 == Comment
 [source,asciidoc]
 ----
