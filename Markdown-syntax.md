@@ -200,17 +200,17 @@ Visit [README file][readmefile], please.
 
 ## A table
 
-| Smile         | Description      |
-| ------------- | ---------------- |
-| 🍔            | Hamburger        |
-| 🎁            | A present        |
-| ℹ️            | Information icon |
+| Emoji | Description      | Code |
+| ----- | ---------------- | ---- |
+| 🍔    | Hamburger        | \:   |
+| 🎁    | A present        | \:   |
+| ℹ️    | Information icon | \:   |
 
-```plain
-| A header | It is also a header        |
-| -------- | -------------------------- |
-| Foo      | Programmers like this word |
-| Bug      | They hate this word        |
+```markdown
+| A header | Second header      |
+| -------- | ------------------ |
+| Foo      | Magic word         |
+| 42       | Purpose of life 😄 |
 ```
 
 ## Note
@@ -227,22 +227,18 @@ Visit [README file][readmefile], please.
 
 ## Keycode
 
-<kbd>Alt+F4</kbd>
+<kbd>Alt</kbd>+<kbd>F4</kbd>
 
 ```html
-<kbd>Test value</kbd>
+<kbd>F11</kbd>
 ```
 
 ## A code block
 
-```csharp
-using UnityEngine;
-public class Example: MonoBehaviour {
-    // It is a comment in a C Sharp script.
-    private int myBrains;
-    void Start() {
-        myBrains = 0;
-    }
+```css
+/* A CSS Comment */
+:root {
+  font-family: "JetBrains Mono", monospace;
 }
 ```
 
