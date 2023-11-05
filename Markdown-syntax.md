@@ -148,17 +148,21 @@ Visit [README file][readmefile], please.
 
 ## Image
 
-![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png)
+![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png "hello.jpg")
 
 ```markdown
-![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/1f973.svg)
+![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/emoji/1f973.svg "Just a title")
+```
+
+```markdown
+![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/emoji/1f973.svg)
 ```
 
 ```html
 <img width="128px" height="128px"
   alt="Face with Party Horn and Party Hat"
   title="Face with Party Horn and Party Hat"
-  src="https://vitaliklevin.github.io/files/svg/1f973.svg">
+  src="https://vitaliklevin.github.io/files/svg/emoji/1f973.svg">
 ```
 
 ### Image with link
@@ -172,17 +176,17 @@ Visit [README file][readmefile], please.
 <a>
 
 ```markdown
-[![Test Value](https://vitaliklevin.github.io/files/svg/1f4e1.svg)](#a-code-block)
+[![Test Value](https://vitaliklevin.github.io/files/svg/by-sa.svg)](#a-code-block)
 ```
 
 ```html
-<a href="#headings" title="Test Value">
+<a href="#headings">
   <img src="https://vitaliklevin.github.io/files/images/nves-box.png"
     alt="Test Value">
 </a>
 ```
 
-## An array
+## Hidden text with a summary
 
 <details>
   <summary>What I must do today</summary>
@@ -200,20 +204,20 @@ Visit [README file][readmefile], please.
 
 ## A table
 
-| Emoji | Description      | Code |
-| ----- | ---------------- | ---- |
-| 🍔    | Hamburger        | \:   |
-| 🎁    | A present        | \:   |
-| ℹ️    | Information icon | \:   |
+| Emoji | Description      | Code                    |
+| ----- | ---------------- | ----------------------- |
+| 🍔     | Hamburger        | `:hamburger:`           |
+| 🎁    | A present        | `:gift:`                |
+| ℹ️    | Information icon | `:information_source:`  |
 
 ```markdown
 | A header | Second header      |
 | -------- | ------------------ |
 | Foo      | Magic word         |
-| 42       | Purpose of life 😄 |
+| 42       | Purpose of life    |
 ```
 
-## Note
+## Blockquote
 
 > Nice bike
 
@@ -223,6 +227,33 @@ Visit [README file][readmefile], please.
 
 ```html
 <blockquote>Test value</blockquote>
+```
+
+### Multiline
+
+```markdown
+> This text is a text-fish.
+> You will go bananas after reading this bunch of words.
+```
+
+### GitHub note
+
+> [!NOTE]
+> Test value can't destroy your PC.
+
+```markdown
+> [!NOTE]
+> Don't use easy passwords like `123456` or `qwerty`.
+```
+
+### GitHub warning
+
+> [!WARNING]
+> You are too weak for running.
+
+```markdown
+> [!WARNING]
+> 0xDEAD is a hex meme not a word.
 ```
 
 ## Keycode
@@ -238,7 +269,7 @@ Visit [README file][readmefile], please.
 ```css
 /* A CSS Comment */
 :root {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "JetBrains Mono Regular", monospace;
 }
 ```
 
