@@ -126,10 +126,14 @@ ___Space = %20___
 
 ## Link
 
-[Wiki Homepage](https://github.com/vitaliklevin/nature-vs-spirits/wiki)
+[Wiki Homepage](https://github.com/vitaliklevin/nature-vs-spirits/wiki "This link leads to Homepage")
 
 ```markdown
-[Best pictures from Vitaliy Levin's website](https://vitaliklevin.github.io/picofmonth/)
+[Reddit](https://reddit.com "Reddit Homepage")
+```
+
+```markdown
+["Best" pictures from Vitaliy Levin's website](https://vitaliklevin.github.io/picofmonth/)
 ```
 
 ```markdown
@@ -211,10 +215,10 @@ Visit [README file][readmefile], please.
 | ℹ️    | Information icon | `:information_source:`  |
 
 ```markdown
-| A header | Second header      |
-| -------- | ------------------ |
-| Foo      | Magic word         |
-| 42       | Purpose of life    |
+| A header | Second header    |
+| -------- | ---------------- |
+| Foo      | Magic word       |
+| 42       | Purpose of life  |
 ```
 
 ## Blockquote
