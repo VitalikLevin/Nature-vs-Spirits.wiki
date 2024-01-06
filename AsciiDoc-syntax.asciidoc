@@ -89,7 +89,7 @@ image::https://vitaliklevin.github.io/files/images/spaceworm.png[Worm in Space]
 image::https://vitaliklevin.github.io/files/svg/1f4be.svg[Floppy Disk]
 ----
 == A footnote
-Markdown *0* - AsciiDoc *1*.footnote:[GitHub wiki doesn't support Markdown footnotes]
+Markdown *0* - AsciiDoc *1*.footnote:[GitHub wiki doesn't support Markdown footnotes. `+2023-01-26+`]
 [source,asciidoc]
 ----
 Test phrase.footnote:[In Github footnotes are rendered in the end of a document.]
@@ -111,7 +111,7 @@ using UnityEngine;
 
 == Instead of `+<br>+`
 One day an average man walked on a street +
-...but he didn't notice a car.
+and he didn't notice a black hole below him.
 [source,asciidoc]
 ----
 There is a JavaScript `+variable+` +
