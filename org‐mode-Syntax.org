@@ -113,6 +113,16 @@ Q_{n} = I^{2} x R x t
   [[https://vitaliklevin.github.io/files/svg/1f4be.svg][Floppy Disk]]
 #+END_SRC
 
+** Table
+
+|it|is|so|easy|
+|to|create|tables|here|
+
+#+BEGIN_SRC org
+  |You|don't need|to|
+  |care about|table|layout|
+#+END_SRC
+
 ** A code block
 #+BEGIN_SRC python
   import logging
