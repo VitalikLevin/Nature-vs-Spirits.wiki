@@ -141,9 +141,9 @@ You are going to https://google.com, aren't you?
 ```
 
 ```markdown
-Visit [README file][readmefile], please.
+Watch the [source code][src] of this page, please.
 
-[readmefile]: https://github.com/vitaliklevin/nature-vs-spirits#readme
+[src]: https://raw.githubusercontent.com/wiki/VitalikLevin/Nature-vs-Spirits/Markdown-syntax.md
 ```
 
 ```html
@@ -258,6 +258,16 @@ Visit [README file][readmefile], please.
 ```markdown
 > [!WARNING]
 > 0xDEAD is a hex meme not a word.
+```
+
+### GitHub caution
+
+> [!CAUTION]
+> This is a legacy trick.
+
+```markdown
+> [!CAUTION]
+> Your password is too weak.
 ```
 
 ## Keycode
