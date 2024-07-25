@@ -76,17 +76,11 @@ Q_{n} = I^{2} x R x t
   The ^{superscript} and the _{subscript} are best friends.
 #+END_SRC
 
-** Blockquote
-#+BEGIN_QUOTE
-=Intel Pentium= sounds like a name for a toothpaste. --- Random man in 1993
-#+END_QUOTE
-
-#+NAME: quote
-#+BEGIN_SRC org
-  ,#+BEGIN_QUOTE
-  I invented the PS2 --- one of phrases from Grand Theft Auto III
-  ,#+END_QUOTE
-#+END_SRC
+** Special symbols
+| --  | ~--~  |
+| --- | ~---~ |
+| ... | ~...~ |
+| \pi | ~\pi~ |
 
 ** Links
 
@@ -113,6 +107,28 @@ Q_{n} = I^{2} x R x t
   [[https://vitaliklevin.github.io/files/svg/1f4be.svg][Floppy Disk]]
 #+END_SRC
 
+** List
+- This is an item
++ Test item
+  + Test item 2.1
+    - Test 2.1.1
+
+#+BEGIN_SRC org
+- Bullet type one
+  + This item will be rendered properly
++ Bullet type two
+#+END_SRC
+
+*** Ordered
+1. Monday
+2) Tuesday
+
+#+BEGIN_SRC org
+1) Test value
+2. Foo
+42. Bar (will be rendered as ~3. Bar~)
+#+END_SRC
+
 ** Table
 
 |it|is|so|easy|
@@ -121,6 +137,18 @@ Q_{n} = I^{2} x R x t
 #+BEGIN_SRC org
   |You|don't need|to|
   |care about|table|layout|
+#+END_SRC
+
+** Blockquote
+#+BEGIN_QUOTE
+=Intel Pentium= sounds like a name for a toothpaste. --- Random man in 1993
+#+END_QUOTE
+
+#+NAME: quote
+#+BEGIN_SRC org
+  ,#+BEGIN_QUOTE
+  I invented the PS2 --- one of phrases from Grand Theft Auto III
+  ,#+END_QUOTE
 #+END_SRC
 
 ** A code block
