@@ -1,0 +1,35 @@
+=======
+Level 1
+=======
+::
+
+    ===================================
+    The first heading is always Level 1
+    ===================================
+
+Level 2
+-------
+::
+
+    The second level
+    ----------------
+
+Level 3
+~~~~~~~
+::
+
+    Test heading 3
+    ~~~~~~~~~~~~~~
+
+Code block
+----------
+::
+
+    import logging
+    logging.info("test value")
+
+::
+
+    ::
+    
+        exit /b
