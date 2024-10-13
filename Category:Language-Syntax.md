@@ -1,8 +1,10 @@
 > ℹ️ Note: It is a page for a category.
 
 ### A
-- [Asciidoc](./asciidoc-syntax)
+- [Asciidoc](./AsciiDoc-Syntax)
 ### M
-- [Markdown](./markdown-syntax)
+- [Markdown](./Markdown-Syntax)
 ### O
-- [Org](./org-mode-syntax)
+- [Org](./org-mode-Syntax)
+### R
+- [reStructuredText](./reStructuredText-Syntax)
