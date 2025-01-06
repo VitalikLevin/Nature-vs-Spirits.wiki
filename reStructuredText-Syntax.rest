@@ -21,9 +21,63 @@ Level 3
     Test heading 3
     ~~~~~~~~~~~~~~
 
+Something bold
+--------------
+**Must be bold**
+::
+    **1337**
+
+Something italic
+----------------
+*Test string*
+::
+    *It is italic*
+
+Monospace
+---------
+`In docs it is called interpreted text.`
+::
+    `x=42`
+
+Links
+-----
+https://duckduckgo.com/ is a good search engine.
+::
+    Go to https://code.visualstudio.com/docs/ to view its documentation.
+
+A hyperlink to `.rst` docs_
+
+.. _docs: https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html
+
+::
+
+    In Markdown_ it is very easy to create hyperlink.
+
+    _Markdown: ../Markdown_syntax
+
+Image
+-----
+.. image:: https://vitaliklevin.github.io/files/images/roofday-23.png
+   :alt: A creepy attic
+::
+
+    .. image:: https://vitaliklevin.github.io/files/icons/favicon.svg
+       :alt: A wormfolder
+
+Image with link
+~~~~~~~~~~~~~~~
+.. image:: https://vitaliklevin.github.io/files/svg/emoji/1f973.svg
+   :alt: An image with link to “Link” heading
+   :target: #link
+
+::
+
+    .. image:: https://vitaliklevin.github.io/files/images/im-a-teapot.png
+       :target: https://vitaliklevin.github.io/teapot/
+
 Code block
 ----------
-::
+.. code:: python
 
     import logging
     logging.info("test value")
@@ -32,4 +86,12 @@ Code block
 
     ::
     
+        rem Code block without highlighting
         exit /b
+
+.. code:: rst
+
+    ..code:: shell
+    
+        echo "$(pwd)"
+        # Highlighted version
