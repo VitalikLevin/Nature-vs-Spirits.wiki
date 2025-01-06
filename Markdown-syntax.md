@@ -88,6 +88,10 @@ _Test value_
 *The second way*
 ```
 
+```html
+<em>Hello from 2025!</em>
+```
+
 ## Very Important Text
 
 ***Bold'n'Italic***
@@ -98,6 +102,10 @@ _Test value_
 
 ```markdown
 ___Space = %20___
+```
+
+```html
+<strong><em>That's how Bold Italic looks in HTML output</em></strong>
 ```
 
 ## Monospace text
@@ -152,7 +160,7 @@ Watch the [source code][src] of this page, please.
 
 ## Image
 
-![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png "hello.jpg")
+![A pixel worm tries to find the content](https://vitaliklevin.github.io/files/images/not-found.png "not-found.jpg")
 
 ```markdown
 ![Face with Party Horn and Party Hat](https://vitaliklevin.github.io/files/svg/emoji/1f973.svg "Just a title")
@@ -283,14 +291,14 @@ Watch the [source code][src] of this page, please.
 ```css
 /* A CSS Comment */
 :root {
-  font-family: "JetBrains Mono Regular", monospace;
+  font-family: "JetBrains Mono Regular", "Roboto Mono", monospace;
 }
 ```
 
     ```csharp
     using UnityEngine;
     /// <summary>
-    /// An XML comment to the one of the worst scripts ever
+    /// An XML comment to the Hello World script
     /// </summary>
     public class Foo {
         void Start() {
