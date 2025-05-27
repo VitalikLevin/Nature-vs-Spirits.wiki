@@ -68,12 +68,71 @@ Image with link
 ~~~~~~~~~~~~~~~
 .. image:: https://vitaliklevin.github.io/files/svg/emoji/1f973.svg
    :alt: An image with link to “Link” heading
-   :target: #link
+   :target: #links
 
 ::
 
     .. image:: https://vitaliklevin.github.io/files/images/im-a-teapot.png
        :target: https://vitaliklevin.github.io/teapot/
+
+List
+----
+
+- Test array
+
+  * Value 0
+
+::
+
+    - Item 1
+
+      + 1.1 (GitHub wiki requires newline between item and subitem)
+
+    + Item 2
+    * Item 3
+
+Ordered
+~~~~~~~
+
+1. Something
+
+   A. Anything
+
+      i) Everything
+
+::
+
+    GitHub renders ordered lists like this:
+
+    1. Test value
+
+       i. Value of value
+       ii. Testing pending
+
+          a. Value of value of value
+
+             a. Nothing interesting
+
+    2. Even if you write this
+
+       A. 1337
+
+          i) 42
+
+Blockquote
+----------
+
+    Don't quote yourself.
+
+    -- Unknown genius
+
+::
+
+    That's how blockquote looks.
+
+        Test value.
+
+        -- Optional attribution
 
 Code block
 ----------
