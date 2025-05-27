@@ -35,9 +35,9 @@ Something italic
 
 Monospace
 ---------
-`In docs it is called interpreted text.`
+``In docs it is called inline literals.``
 ::
-    `x=42`
+    ``x=42``
 
 Links
 -----
